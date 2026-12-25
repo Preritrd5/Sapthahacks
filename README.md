@@ -45,3 +45,7 @@ pnpm test
 - [Tailwind CSS v4](https://tailwindcss.com/) & Radix UI
 - [Google Gemini API](https://ai.google.dev/) (`gemini-3.1-flash-lite`)
 - [Supabase](https://supabase.com/)
+
+## Project case study
+
+For additional project context, see the [Sapthahacks case study](https://preritrd.vercel.app/projects/sapthahacks) in Prerit R Deyagond's developer portfolio.
